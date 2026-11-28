@@ -14,7 +14,7 @@
 
 ---
 
-## 🇺🇸 About me
+##  About me
 
 I'm a Quality Assurance professional with a background in engineering and experience in software quality, test automation, API testing, observability and process improvement.
 
@@ -38,7 +38,7 @@ More than a collection of repositories, this profile represents my professional 
 
 ---
 
-## 🇧🇷 Sobre mim
+## Sobre mim
 
 Sou profissional de Quality Assurance com experiência em engenharia, qualidade de software, automação de testes, validação de APIs, observabilidade e melhoria contínua de processos.
 
