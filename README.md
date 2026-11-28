@@ -1,3 +1,4 @@
+
 <div align="center">
 
 # Hello, I'm Victor Martins! 👋
@@ -14,7 +15,7 @@
 
 ---
 
-##  About me
+## About me
 
 I'm a Quality Assurance professional with a background in engineering and experience in software quality, test automation, API testing, observability and process improvement.
 
@@ -139,6 +140,34 @@ Projeto em desenvolvimento voltado à automação da coleta de atividades de QA 
 
 ---
 
+## 📊 GitHub Statistics | Estatísticas
+
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=vmartinsdasilva62-web&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"/>
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vmartinsdasilva62-web&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+### 🔥 Contribution Streak
+
+<div align="center">
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=vmartinsdasilva62-web&theme=tokyonight&hide_border=true)
+
+</div>
+
+### 📈 Contribution Activity
+
+<div align="center">
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=vmartinsdasilva62-web&theme=tokyo-night&hide_border=true)
+
+</div>
+
+---
+
 ## 💼 Professional Services | Serviços profissionais
 
 | English | Português |
@@ -167,9 +196,15 @@ Projeto em desenvolvimento voltado à automação da coleta de atividades de QA 
 
 ## 🌎 Let's connect | Vamos nos conectar
 
+<div align="center">
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](LINK_DO_LINKEDIN)
 
 [![Fiverr](https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](LINK_DO_FIVERR)
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vmartinsdasilva62-web)
+
+</div>
 
 ---
 
@@ -178,5 +213,7 @@ Projeto em desenvolvimento voltado à automação da coleta de atividades de QA 
 ### Quality is not just a process. It's a mindset.
 
 ### Qualidade não é apenas um processo. É uma mentalidade.
+
+![Profile Views](https://komarev.com/ghpvc/?username=vmartinsdasilva62-web&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS)
 
 </div>
