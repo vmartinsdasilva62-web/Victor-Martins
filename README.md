@@ -202,8 +202,6 @@ Projeto em desenvolvimento voltado à automação da coleta de atividades de QA 
 
 [![Fiverr](https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](LINK_DO_FIVERR)
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vmartinsdasilva62-web)
-
 </div>
 
 ---
@@ -213,7 +211,5 @@ Projeto em desenvolvimento voltado à automação da coleta de atividades de QA 
 ### Quality is not just a process. It's a mindset.
 
 ### Qualidade não é apenas um processo. É uma mentalidade.
-
-![Profile Views](https://komarev.com/ghpvc/?username=vmartinsdasilva62-web&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS)
 
 </div>
